@@ -127,3 +127,4 @@ git remote add origin https://github.com/SEU_USUARIO/SEU_REPOSITORIO.git
 git push -u origin main
 ```
 Se necessário configure `git config --global user.name "Seu Nome"` e `git config --global user.email "seu-email"`. Autentique com a opção suportada pelo GitHub. Substitua o endereço pelo seu repositório. Publique seus próprios logs, acrescente integrantes e link ao relatório técnico de até cinco páginas. O manual de execução é um material complementar, não o relatório final assinado pelo grupo.
+# Redes-Moveis
