@@ -1,0 +1,4 @@
+2026-12-06T08:06:44.928-03:00 [C] INICIO seq= ttl= de= para= temp= 127.0.0.1:5005
+2026-12-06T08:06:45.082-03:00 [C] RECEPCAO seq=1 ttl=0 de=R2 para= temp=29.6 
+2026-12-06T08:06:45.082-03:00 [C] ENTREGA_UNICA seq=1 ttl=0 de=R2 para= temp=29.6 
+2026-12-06T08:06:50.143-03:00 [C] FIM seq= ttl= de= para= temp= 

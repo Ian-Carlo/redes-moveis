@@ -1,0 +1,5 @@
+{"execucao": "T3_20261206_080404_821328", "horario": "2026-12-06T08:04:04.821-03:00", "no": "", "acao": "INICIO_TESTE", "detalhe": "host=127.0.0.1; Python 3.14.4"}
+{"execucao": "T3_20261206_080404_821328", "horario": "2026-12-06T08:04:23.144-03:00", "no": "S", "acao": "PAUSA_SENSOR", "detalhe": ""}
+{"execucao": "T3_20261206_080404_821328", "horario": "2026-12-06T08:04:25.163-03:00", "no": "R1", "acao": "NO_DESLIGADO", "detalhe": ""}
+{"execucao": "T3_20261206_080404_821328", "horario": "2026-12-06T08:04:25.163-03:00", "no": "S", "acao": "RETOMADA_SENSOR", "detalhe": ""}
+{"execucao": "T3_20261206_080404_821328", "horario": "2026-12-06T08:04:50.282-03:00", "no": "", "acao": "FIM_TESTE", "detalhe": ""}

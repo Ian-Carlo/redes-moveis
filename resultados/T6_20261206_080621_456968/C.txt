@@ -1,0 +1,2 @@
+2026-12-06T08:06:21.489-03:00 [C] INICIO seq= ttl= de= para= temp= 127.0.0.1:5005
+2026-12-06T08:06:44.847-03:00 [C] FIM seq= ttl= de= para= temp= 

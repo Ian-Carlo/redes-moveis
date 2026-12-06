@@ -1,0 +1,5 @@
+2026-12-06T08:06:44.979-03:00 [R2] INICIO seq= ttl= de= para= temp= 127.0.0.1:5002
+2026-12-06T08:06:45.082-03:00 [R2] RECEPCAO seq=1 ttl=1 de=R1 para= temp=29.6 
+2026-12-06T08:06:45.082-03:00 [R2] TENTATIVA_ENVIO seq=1 ttl=0 de=R2 para=C temp=29.6 
+2026-12-06T08:06:45.082-03:00 [R2] ENVIO_ACEITO seq=1 ttl=0 de=R2 para=C temp=29.6 
+2026-12-06T08:06:50.135-03:00 [R2] FIM seq= ttl= de= para= temp= 

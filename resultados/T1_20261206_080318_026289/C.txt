@@ -1,0 +1,22 @@
+2026-12-06T08:03:18.057-03:00 [C] INICIO seq= ttl= de= para= temp= 127.0.0.1:5005
+2026-12-06T08:03:18.217-03:00 [C] RECEPCAO seq=1 ttl=0 de=R2 para= temp=29.6 
+2026-12-06T08:03:18.217-03:00 [C] ENTREGA_UNICA seq=1 ttl=0 de=R2 para= temp=29.6 
+2026-12-06T08:03:20.219-03:00 [C] RECEPCAO seq=2 ttl=0 de=R2 para= temp=20.4 
+2026-12-06T08:03:20.219-03:00 [C] ENTREGA_UNICA seq=2 ttl=0 de=R2 para= temp=20.4 
+2026-12-06T08:03:22.220-03:00 [C] RECEPCAO seq=3 ttl=0 de=R2 para= temp=24.1 
+2026-12-06T08:03:22.220-03:00 [C] ENTREGA_UNICA seq=3 ttl=0 de=R2 para= temp=24.1 
+2026-12-06T08:03:24.221-03:00 [C] RECEPCAO seq=4 ttl=0 de=R2 para= temp=23.3 
+2026-12-06T08:03:24.221-03:00 [C] ENTREGA_UNICA seq=4 ttl=0 de=R2 para= temp=23.3 
+2026-12-06T08:03:26.222-03:00 [C] RECEPCAO seq=5 ttl=0 de=R2 para= temp=31.0 
+2026-12-06T08:03:26.222-03:00 [C] ENTREGA_UNICA seq=5 ttl=0 de=R2 para= temp=31.0 
+2026-12-06T08:03:28.222-03:00 [C] RECEPCAO seq=6 ttl=0 de=R2 para= temp=30.2 
+2026-12-06T08:03:28.223-03:00 [C] ENTREGA_UNICA seq=6 ttl=0 de=R2 para= temp=30.2 
+2026-12-06T08:03:30.224-03:00 [C] RECEPCAO seq=7 ttl=0 de=R2 para= temp=33.4 
+2026-12-06T08:03:30.224-03:00 [C] ENTREGA_UNICA seq=7 ttl=0 de=R2 para= temp=33.4 
+2026-12-06T08:03:32.224-03:00 [C] RECEPCAO seq=8 ttl=0 de=R2 para= temp=21.3 
+2026-12-06T08:03:32.225-03:00 [C] ENTREGA_UNICA seq=8 ttl=0 de=R2 para= temp=21.3 
+2026-12-06T08:03:34.225-03:00 [C] RECEPCAO seq=9 ttl=0 de=R2 para= temp=26.3 
+2026-12-06T08:03:34.226-03:00 [C] ENTREGA_UNICA seq=9 ttl=0 de=R2 para= temp=26.3 
+2026-12-06T08:03:36.249-03:00 [C] RECEPCAO seq=10 ttl=0 de=R2 para= temp=20.4 
+2026-12-06T08:03:36.249-03:00 [C] ENTREGA_UNICA seq=10 ttl=0 de=R2 para= temp=20.4 
+2026-12-06T08:03:41.322-03:00 [C] FIM seq= ttl= de= para= temp= 
